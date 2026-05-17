@@ -1,0 +1,6 @@
+@AzureMyPresentationWebsite_HostAddress = http://localhost:5013
+
+GET {{AzureMyPresentationWebsite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
